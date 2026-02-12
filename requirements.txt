@@ -1,0 +1,12 @@
+# Core numerical computing
+numpy
+
+# Dataframes (used in hw1)
+pandas
+
+# Plotting / visualization (used in hw2, hw4)
+matplotlib
+
+# To run the .ipynb notebooks locally
+notebook
+ipykernel
